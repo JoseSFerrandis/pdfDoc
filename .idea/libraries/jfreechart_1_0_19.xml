@@ -1,0 +1,16 @@
+<component name="libraryTable">
+  <library name="jfreechart-1.0.19">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Libraries/jfreechart-1.0.19.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Libraries/pdfbox-2.0.30.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Libraries/fontbox-2.0.30.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Libraries/xmpbox-2.0.30.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Libraries/jcommon-1.0.24.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Libraries/commons-logging-1.2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.ideaLibSources/pdfbox-2.0.30-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>
