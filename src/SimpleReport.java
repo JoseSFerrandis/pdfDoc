@@ -3,7 +3,9 @@ import org.apache.pdfbox.pdmodel.PDPage;
 import org.apache.pdfbox.pdmodel.PDPageContentStream;
 import org.apache.pdfbox.pdmodel.common.PDRectangle;
 import org.apache.pdfbox.pdmodel.font.PDType1Font;
+import org.apache.pdfbox.pdmodel.graphics.image.PDImageXObject;
 
+import java.io.File;
 import java.io.IOException;
 
 
@@ -13,6 +15,9 @@ public class SimpleReport {
         PDPage page = new PDPage(PDRectangle.A4);
         document.addPage(page);
         PDPageContentStream content = new PDPageContentStream(document, page);
+
+        PDImageXObject image = PDImageXObject.createFromFile("img/header.png", document);
+        content.drawImage(image, 70, 700, 175, 40);
 
         content.beginText();
         content.setFont(PDType1Font.HELVETICA, 18);
@@ -53,8 +58,11 @@ public class SimpleReport {
             content.beginText();
             content.setFont(PDType1Font.HELVETICA, 12);
             content.newLineAtOffset(dataX, dataY);
-
             content.endText();
+
+            /*ChartUtils.saveChartAsPNG(new File("chart.png"), chart, 500, 300);
+            PDImageXObject chartImage = PDImageXObject.createFromFile("chart.png", document);
+            content.drawImage(chartImage, 70, 200, 500, 300);*/
         }
 
         content.close();
